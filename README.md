@@ -1,8 +1,12 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Khoa%20(Sogo)%20Ho%20Nguyen&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Khoa (Sogo) Ho Nguyen" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Khoa%20(Sogo)%20Ho%20Nguyen&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=CS%20%40%20TAMU&descSize=18&descAlignY=52" alt="Khoa (Sogo) Ho Nguyen, CS @ TAMU" />
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="160" alt="Animated developer at a desk" />
 
-building ai and ml systems end to end, from training models to the backend, infrastructure, and hardware they run on.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FB3BF&vCenter=true&width=560&lines=building+ai+and+ml+systems+end+to+end;training+models+%E2%86%92+serving+%E2%86%92+hardware;open+source%3A+executorch+%C2%B7+earth2studio+%C2%B7+garnet" alt="building ai and ml systems end to end" />
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="22" alt="" /> building ai and ml systems end to end, from training models to the backend, infrastructure, and hardware they run on.
+
+`ai` · `machine learning` · `ml infrastructure` · `backend systems` · `gpu programming` · `embedded systems`
 
 Email: khoahonguyen0210@gmail.com
 
@@ -13,155 +17,110 @@ Email: khoahonguyen0210@gmail.com
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="" />
 
-### ai & machine learning
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Writing%20Hand.png" width="28" alt="" /> open source
 
-<table>
-<tr>
-<td width="100%" valign="top">
+#### [pytorch/executorch ↗](https://github.com/pytorch/executorch/pull/26031) &nbsp;<sub>new feature</sub>
 
-#### [text2sql ↗](https://github.com/khoahonguyen0210/text2sql) &nbsp;<sub>llm fine-tuning</sub>
+Added XNNPACK support for `split_with_sizes_copy`, with fp16, bf16, quantized inputs, and splits after convolutions. An LSTM model needs **2** XNNPACK calls instead of **26**.
 
-a model that turns plain-English questions into SQL queries for a database. fine-tuned Qwen2.5-Coder-1.5B with QLoRA on one free Kaggle GPU, raising accuracy from 64.2% to 74.8% on databases it never saw, and built an API that checks every query is read-only before it runs.
+<sub>`python` `pytorch` `xnnpack`</sub>
 
-`python` `pytorch` `hugging face transformers` `peft / qlora` `bitsandbytes` `fastapi` `sqlite`
+#### [NVIDIA/earth2studio ↗](https://github.com/NVIDIA/earth2studio/pull/1426) &nbsp;<sub>new feature</sub>
 
-</td>
-</tr>
-</table>
+Added the Hot-Dry-Windy Index, so fire weather risk can be computed from Earth2Studio weather forecasts, with tests and docs.
 
-<table>
-<tr>
-<td width="100%" valign="top">
+<sub>`python` `pytorch`</sub>
 
-#### [ai earth intelligence ↗](https://github.com/khoahonguyen0210/Earth_intelligence) &nbsp;<sub>earth data q&a + forecasting</sub>
+#### [microsoft/garnet ↗](https://github.com/microsoft/garnet/pull/2439) &nbsp;<sub>new feature</sub>
 
-a platform where you ask questions about the Earth in plain English, like how many wildfires burned in a region last summer or what tomorrow's fire risk is. an LLM plans the steps, the system runs them on NASA satellite and weather data, and every number in the answer is checked against the real results.
+Added the `WAIT` command, so a client can wait until its writes reach a set number of replicas or a timeout passes.
 
-`python` `xgboost` `pytorch` `gemini` `rag` `java` `spring boot` `go` `kafka` `react` `postgis` `aws`
+<sub>`c#` `.net`</sub>
 
-</td>
-</tr>
-</table>
+#### [awslabs/mcp ↗](https://github.com/awslabs/mcp/pull/5170) &nbsp;<sub>tests</sub>
 
-<table>
-<tr>
-<td width="100%" valign="top">
+Added `gin_clean_pending_list` to the tests of the server's read-only SQL guard, so one more data-writing function is checked to be blocked.
 
-#### [ai supply chain planner ↗](https://github.com/khoahonguyen0210/AI_Supply_Chain) &nbsp;<sub>forecasting + optimization</sub>
-
-a planning tool for supply chain teams. you ask something like "demand for earbuds will rise 20%, what should I do?" and it forecasts demand, ranks suppliers, and finds the cheapest purchase plan that fits every limit, with nothing ordered until a manager approves.
-
-`python` `lightgbm` `rag` `pgvector` `java` `spring boot` `next.js` `kubernetes`
-
-</td>
-</tr>
-</table>
+<sub>`python` `postgresql`</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="" />
 
-### systems & hardware
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28" alt="" /> projects
 
-<table>
-<tr>
-<td width="100%" valign="top">
+#### [handbridge ↗](https://github.com/khoahonguyen0210/HandBridge) &nbsp;<sub>computer vision · emg · embedded</sub>
 
-#### [distributed task processing platform ↗](https://github.com/khoahonguyen0210/Distributed_Task_Processing_Platform) &nbsp;<sub>job queue</sub>
+Mouse control from webcam hand gestures or recorded wrist EMG, all on device, with one gesture engine that can also drive an ESP32 board. Profiling raised the frame rate from **9.8** to **16.4–19.5 fps**, and the EMG model runs in ONNX Runtime and ExecuTorch, **4×** smaller in INT8.
 
-a system that spreads background jobs across many workers. built on Redis with retries, a dead-letter list for failed jobs, and atomic Lua scripts so no two workers take the same job, and a crashed worker's job gets picked up by another.
+<sub>`python` `mediapipe` `onnx runtime` `executorch` `c` `libfuzzer` `esp32`</sub>
 
-`python` `fastapi` `redis` `lua` `websockets` `docker`
+#### [text2sql ↗](https://github.com/khoahonguyen0210/text2sql) &nbsp;<sub>llm fine-tuning · serving</sub>
 
-</td>
-</tr>
-</table>
+Qwen2.5-Coder-1.5B fine-tuned with QLoRA to turn questions into read-only SQL, raising accuracy on unseen databases from **64.2%** to **74.8%**. Served with vLLM at **16×** the throughput and to AI agents through MCP, and the safety check let **0** writes through in **11,312** tests.
 
-<table>
-<tr>
-<td width="100%" valign="top">
+<sub>`pytorch` `peft / qlora` `vllm` `fastapi` `postgresql` `mcp`</sub>
 
-#### [ai gesture control ↗](https://github.com/khoahonguyen0210/AI_Gesture_Control) &nbsp;<sub>computer vision + embedded</sub>
+#### [ai earth intelligence ↗](https://github.com/khoahonguyen0210/Earth_intelligence) &nbsp;<sub>earth data q&amp;a · forecasting</sub>
 
-control your mouse with hand gestures through a webcam. it tracks 21 points on your hand and sends commands to a simulated ESP32 board over a custom serial protocol, tested by fuzzing it against a second, independent parser.
+Ask about the Earth in plain English and get answers from NASA satellite and weather data and NVIDIA Earth-2 forecasts, with every number checked. The daily GPU run is **39–47%** faster after profiling, ensembles run **1.9×** faster on two GPUs, and batching gives **4×** the serving throughput.
 
-`python` `opencv` `mediapipe` `c` `c++` `libfuzzer` `esp32`
+<sub>`xgboost` `pytorch` `cuda` `triton` `spring boot` `go` `kafka` `postgis`</sub>
 
-</td>
-</tr>
-</table>
+#### [ai supply chain planner ↗](https://github.com/khoahonguyen0210/AI_Supply_Chain) &nbsp;<sub>forecasting · optimization</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="" />
+Forecasts demand, ranks suppliers, and finds the cheapest purchase plan, with a manager approving every order. Forecasts are **11%** more accurate than a simple average, plans cost **13%** less, and the assistant handles **90%** of new requests correctly.
 
-### team projects & collaborative engineering
+<sub>`lightgbm` `pgvector` `spring boot` `next.js` `kubernetes` `terraform`</sub>
 
-<table>
-<tr>
-<td width="100%" valign="top">
+#### [distributed task processing ↗](https://github.com/khoahonguyen0210/Distributed_Task_Processing_Platform) &nbsp;<sub>job queue · autoscaling</sub>
 
-#### [coral ↗](https://github.com/Andy-C18/Coral) &nbsp;·&nbsp; co-project manager &nbsp;<sub>location-based activity discovery · Texas A&amp;M Coding Club</sub>
+Job queue for background work and LLM requests, where Redis Lua scripts keep two workers from taking the same job and KEDA scales workers and llama.cpp servers. **7,200 of 7,200** test jobs succeeded, and KEDA used **28%** less model-server time than fixed servers.
 
-co-leading a Texas A&M Coding Club project team as co-project manager, building a map-based app that helps students find people to do activities with: post an activity at a real place, discover nearby ones, and request to join. I plan the roadmap, split the work across the team, and keep the frontend, backend, and database pieces moving together.
-
-`react` `typescript` `vite` `node.js` `fastify` `postgresql` `docker`
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-#### [HowdyHack - rollwatch ↗](https://github.com/khoahonguyen0210/rollwatch) &nbsp;<sub>baby roll alert</sub>
-
-built with a team of four at HowdyHack, Texas A&M's hackathon, a sensor pod for a baby's onesie that notices when the baby rolls onto their stomach, sounds an alarm, and buzzes the parent's phone. it is a prototype only, not a medical device.
-
-`c++` `esp32-s3` `bluetooth le` `javascript` `webrtc` `ntfy`
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-#### airline pricing and market demand forecasting &nbsp;<sub>Aggie Data Science Club × American Airlines</sub>
-
-collaborating with an Aggie Data Science Club team on an industry-sponsored machine learning project for American Airlines. the work is under NDA, so the data and results stay private.
-
-`python` `pandas` `scikit-learn` `xgboost` `seaborn`
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-#### cuda vision &nbsp;<sub>gpu programming · Texas A&amp;M Coding Club</sub>
-
-collaborating with a Texas A&M Coding Club team to learn GPU programming by writing CUDA C++ versions of compute-heavy tasks, then profiling and tuning them to run faster than the CPU version.
-
-`cuda` `c++` `gpu profiling` `benchmarking`
-
-</td>
-</tr>
-</table>
+<sub>`fastapi` `redis` `lua` `kubernetes` `keda`</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=3" width="100%" alt="" />
 
-### currently interested in
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="28" alt="" /> collaborative engineering
 
-`ai` · `machine learning` · `ml infrastructure` · `backend systems` · `gpu programming` · `embedded systems`
+#### [coral ↗](https://github.com/Andy-C18/Coral) &nbsp;<sub>co-project manager · Texas A&amp;M Coding Club</sub>
 
-<div align="center">
+Leading a team of 40 to build a map app where students post activities at real places and find people to join.
 
-Email: khoahonguyen0210@gmail.com
+<sub>`react` `typescript` `fastify` `postgresql` `docker`</sub>
 
-<a href="https://www.linkedin.com/in/khoa-ho-nguyen"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-<a href="https://github.com/khoahonguyen0210"><img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
+#### airline demand forecasting &nbsp;<sub>Aggie Data Science Club × American Airlines</sub>
 
-</div>
+Built with a team of 50 for American Airlines: a model that forecasts monthly passengers on every route two years ahead from AA, FAA, and Census data, tested against a seasonal baseline. The data and results are under NDA.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
+<sub>`pandas` `scikit-learn` `gradient boosting` `xgboost`</sub>
+
+#### cuda vision &nbsp;<sub>Texas A&amp;M Coding Club</sub>
+
+Built with a team of 20: CUDA C++ versions of compute-heavy tasks, profiled and tuned to run faster than the CPU version.
+
+<sub>`cuda` `c++` `profiling`</sub>
+
+#### [leadflow ↗](https://github.com/Kwshal1/LeadFlow) &nbsp;<sub>Ignite 2026 Design Challenge · Salesforce</sub>
+
+Built with a team of 4: an app that cleans messy sales data, scores every lead, assigns each one to the best-matching rep, and shows it all on a manager dashboard.
+
+<sub>`python` `pandas` `streamlit`</sub>
+
+#### [rollwatch ↗](https://github.com/khoahonguyen0210/rollwatch) &nbsp;<sub>HowdyHack</sub>
+
+Built with a team of 4: a sensor pod for a baby's onesie that sounds an alarm and buzzes the parent's phone when the baby rolls onto their stomach. A prototype, not a medical device.
+
+<sub>`c++` `esp32-s3` `bluetooth le` `javascript` `webrtc`</sub>
+
+#### [sentinel ↗](https://github.com/khoahonguyen0210/AKY-Datathon) &nbsp;<sub>TAMU Datathon</sub>
+
+Built with a team of 3: a security log investigation tool that flags events matching detection rules, draws the attack path, and writes a report where every conclusion cites its log line.
+
+<sub>`fastapi` `react` `cytoscape.js` `grok api`</sub>
+
+#### [yak poker bot ↗](https://github.com/khoahonguyen0210/YAK-poker-bot) &nbsp;<sub>TAMU Datathon</sub>
+
+Built with a team of 3: a short-deck Omaha bot that simulates up to 400 opponent hands per decision inside a time budget and bets differently against aggressive or timid players.
+
+<sub>`python` `numpy` `monte carlo`</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" alt="" />
