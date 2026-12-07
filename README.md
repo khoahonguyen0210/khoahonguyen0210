@@ -21,25 +21,25 @@ Email: khoahonguyen0210@gmail.com
 
 #### [pytorch/executorch ↗](https://github.com/pytorch/executorch/pull/26031) &nbsp;<sub>new feature</sub>
 
-Added XNNPACK support for `split_with_sizes_copy`, with fp16, bf16, quantized inputs, and splits after convolutions. An LSTM model needs **2** XNNPACK calls instead of **26**.
+Added support for the split step inside LSTM layers to the XNNPACK backend, so LSTM models stop switching back to fallback code and need **2** XNNPACK calls instead of **26**.
 
 <sub>`python` `pytorch` `xnnpack`</sub>
 
 #### [NVIDIA/earth2studio ↗](https://github.com/NVIDIA/earth2studio/pull/1426) &nbsp;<sub>new feature</sub>
 
-Added the Hot-Dry-Windy Index, so fire weather risk can be computed from Earth2Studio weather forecasts, with tests and docs.
+Added the Hot-Dry-Windy Index, a wildfire risk score built from wind speed and how dry the air is, so users can get fire risk straight from a weather forecast.
 
 <sub>`python` `pytorch`</sub>
 
 #### [microsoft/garnet ↗](https://github.com/microsoft/garnet/pull/2439) &nbsp;<sub>new feature</sub>
 
-Added the `WAIT` command, so a client can wait until its writes reach a set number of replicas or a timeout passes.
+Added the `WAIT` command, which lets an app pause until its latest writes are copied to backup servers, so the data survives if the main server goes down.
 
 <sub>`c#` `.net`</sub>
 
 #### [awslabs/mcp ↗](https://github.com/awslabs/mcp/pull/5170) &nbsp;<sub>tests</sub>
 
-Added `gin_clean_pending_list` to the tests of the server's read-only SQL guard, so one more data-writing function is checked to be blocked.
+Added a test making sure the Postgres server's read-only mode blocks `gin_clean_pending_list`, a function that quietly changes data.
 
 <sub>`python` `postgresql`</sub>
 
