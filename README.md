@@ -21,7 +21,7 @@ Email: khoahonguyen0210@gmail.com
 
 #### [pytorch/executorch ↗](https://github.com/pytorch/executorch/pull/26031) &nbsp;<sub>new feature</sub>
 
-Added support for the split step inside LSTM layers to the XNNPACK backend, so LSTM models stop switching back to fallback code and need **2** XNNPACK calls instead of **26**.
+Added support for the split step inside LSTM layers to the XNNPACK backend, now in ExecuTorch main. LSTM models no longer switch back to fallback code and need **2** XNNPACK calls instead of **26**.
 
 <sub>`python` `pytorch` `xnnpack`</sub>
 
